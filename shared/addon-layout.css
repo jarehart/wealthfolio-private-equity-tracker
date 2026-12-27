@@ -1,0 +1,60 @@
+.toolkit {
+  max-width: 74rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 3vw, 2rem);
+  color: var(--foreground, CanvasText);
+}
+.toolkit h1, .toolkit h2, .toolkit h3 { margin: 0; font-weight: 650; }
+.toolkit h1 { font-size: clamp(1.5rem, 4vw, 2rem); }
+.toolkit h2 { font-size: 1.22rem; }
+.toolkit h3 { font-size: 1.04rem; }
+.toolkit p { margin-block: .5rem; }
+.toolkit .muted { color: var(--muted-foreground, CanvasText); }
+.toolkit .panel { margin: 1rem 0; padding: clamp(.8rem, 2vw, 1.2rem); border: 1px solid var(--border, GrayText); border-radius: .65rem; }
+.toolkit .grid, .toolkit .metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: .75rem 1rem;
+  margin: .85rem 0;
+}
+.toolkit .toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: .6rem; margin: .75rem 0; }
+.toolkit .toolbar > label { flex: 1 1 13rem; }
+.toolkit label { display: grid; align-content: start; gap: .35rem; min-width: 0; font-weight: 550; }
+.toolkit label > span { font-size: .88em; font-weight: 400; }
+.toolkit input, .toolkit select, .toolkit button, .toolkit textarea {
+  min-width: 0;
+  max-width: 100%;
+  padding: .45rem .65rem;
+  border: 1px solid var(--border, GrayText);
+  border-radius: .4rem;
+  background: var(--background, Canvas);
+  color: var(--foreground, CanvasText);
+  font: inherit;
+}
+.toolkit input[type="file"]::file-selector-button {
+  padding: .4rem .65rem;
+  margin-inline-end: .7rem;
+  border: 0;
+  border-radius: .3rem;
+  background: var(--muted, ButtonFace);
+  color: var(--foreground, ButtonText);
+  font: inherit;
+  cursor: pointer;
+}
+.toolkit button { font-weight: 600; cursor: pointer; }
+.toolkit button:disabled { opacity: .55; cursor: default; }
+.toolkit button[aria-pressed="true"] { background: var(--muted, ButtonFace); }
+.toolkit .primary { background: var(--primary, Highlight); color: var(--primary-foreground, HighlightText); }
+.toolkit .metrics > div { background: var(--muted, Canvas); padding: .65rem; border-radius: .35rem; }
+.toolkit .metrics dt { color: var(--muted-foreground, CanvasText); }
+.toolkit .metrics dd { margin: .25rem 0 0; font-weight: 650; font-variant-numeric: tabular-nums; }
+.toolkit .table { max-height: 27rem; overflow: auto; margin: .75rem 0; border: 1px solid var(--border, GrayText); border-radius: .4rem; }
+.toolkit table { width: 100%; border-collapse: separate; border-spacing: 0; }
+.toolkit th, .toolkit td { text-align: left; padding: .55rem .65rem; vertical-align: top; }
+.toolkit thead th { position: sticky; top: 0; background: var(--background, Canvas); }
+.toolkit tbody tr > * { border-top: 1px solid var(--border, GrayText); }
+.toolkit .amount { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.toolkit summary { cursor: pointer; font-weight: 600; }
+.toolkit .check { display: flex; align-items: center; gap: .45rem; margin: .75rem 0; }
+.toolkit .notice { padding: .65rem; border-inline-start: 3px solid var(--border, GrayText); overflow-wrap: anywhere; }
+.toolkit :focus-visible { outline: 2px solid var(--ring, Highlight); outline-offset: 2px; }

@@ -1,0 +1,5 @@
+positionId,issuer,round,instrument,currency,asOf,investmentDate,units,cost,estimatedValue,realizedProceeds,status,platform,source,document,notes
+meadow-seed,Meadow Robotics,Seed,Preferred equity,USD,2026-04-01,2024-04-01,37.125,1234.56,1600.25,0,Active,Demo Crowdfunding,Synthetic investor update,meadow-demo.pdf,Seed preferred shares
+meadow-seed,Meadow Robotics,Seed,Preferred equity,USD,2026-10-01,2024-04-01,37.125,1234.56,1780.25,0,Active,Demo Crowdfunding,Synthetic investor update,meadow-demo.pdf,Revised estimate
+meadow-a,Meadow Robotics,Series A,SAFE,USD,2026-10-01,2026-01-12,,800,,0,Active,Demo Crowdfunding,Synthetic agreement,,Valuation unavailable
+harbor-debt,Harbor Energy,2025 note,Debt,EUR,2026-10-01,2025-06-30,,950,650,300,Active,Direct,Synthetic investor update,,Proceeds are cumulative

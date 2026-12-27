@@ -1,0 +1,32 @@
+{
+  "name": "@jarehart/wealthfolio-private-equity-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "bundle": "pnpm build && python3 scripts/package-addon.py",
+    "verify": "pnpm typecheck && pnpm test && pnpm bundle"
+  },
+  "dependencies": {
+    "papaparse": "5.5.3",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@types/papaparse": "5.3.16",
+    "@types/react": "19.2.14",
+    "@wealthfolio/addon-sdk": "3.14.1",
+    "vite": "7.3.8",
+    "@types/node": "22.19.11",
+    "typescript": "5.9.3"
+  },
+  "license": "MIT",
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

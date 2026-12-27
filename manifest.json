@@ -1,0 +1,41 @@
+{
+  "id": "family-toolkit-private-investments",
+  "name": "Private Investments Tracker",
+  "version": "0.1.0",
+  "description": "Track private investment rounds, cost, proceeds, and dated estimates.",
+  "author": "jarehart",
+  "main": "dist/addon.js",
+  "sdkVersion": "3.14.1",
+  "minWealthfolioVersion": "3.14.1",
+  "enabled": true,
+  "contributes": {
+    "routes": [
+      {
+        "id": "private-investments"
+      }
+    ],
+    "links": {
+      "sidebar": [
+        {
+          "id": "private-investments",
+          "route": "private-investments",
+          "label": "Private Investments",
+          "icon": "briefcase",
+          "order": 105
+        }
+      ]
+    }
+  },
+  "hostDependencies": {
+    "react": "^19.2.0"
+  },
+  "permissions": [
+    {
+      "category": "alternative-assets",
+      "functions": [
+        "getAll"
+      ],
+      "purpose": "Link existing alternative assets in the active profile."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+.addon-attribution {
+  margin-block-start: 1.5rem;
+  padding-block: 0.85rem 0.25rem;
+  border-block-start: 1px solid var(--border, GrayText);
+  color: var(--muted-foreground, CanvasText);
+  font-size: 0.8125rem;
+  text-align: center;
+}
